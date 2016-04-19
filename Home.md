@@ -14,3 +14,8 @@ The site will probably run on something similar like express. The background tas
 A project like UglifyJS is quite big, a consequence of this is that there will be always bugs, typos, lack of features or mistakes. While small mistakes are obvious, bugs and new features can be complex or may involve other complications.
 
 Therefore, it's advised not to use this tool for begging. Beggars will end up making these features themselves which may or may not be helped by others. Some things aren't that simple and take time to understand and correct.
+
+## TODO
+
+- [ ] Deciding which part of the project shall be public and which may be private. Frontend stuff is probably going to be public, and so will be the tester. Background thread may be held private for now.
+- [ ] Set up prototype.
