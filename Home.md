@@ -24,3 +24,7 @@ Meh, I just try to keep as much things public when I can if it involves code. Lo
 - [x] Set up prototype. (Actually, everything needs to be rewritten in specs so there will be less clutter in the codebase)
 
 - [ ] Every step is a huge step forwards and should be indicated as such. Regressions are important as well. The goals should **never** be to reach 100% in the least possible time possible.
+
+## Project todo
+
+- [ ] Maybe set up own test262 runner. This might speed up testing and get more reliable information. It will require some maintenance but we'll see how it goes.
