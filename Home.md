@@ -17,7 +17,10 @@ Therefore, it's advised not to use this tool for begging. Beggars will end up ma
 
 ## TODO
 
-- [ ] Deciding which part of the project shall be public and which may be private. Frontend stuff is probably going to be public, and so will be the tester. Background thread may be held private for now.
-- [ ] Set up prototype.
+- [x] Deciding which part of the project shall be public and which may be private. Frontend stuff is probably going to be public, and so will be the tester. Background thread may be held private for now.
+
+Meh, I just try to keep as much things public when I can if it involves code. Logs are kept private.
+
+- [x] Set up prototype. (Actually, everything needs to be rewritten in specs so there will be less clutter in the codebase)
 
 - [ ] Every step is a huge step forwards and should be indicated as such. Regressions are important as well. The goals should **never** be to reach 100% in the least possible time possible.
